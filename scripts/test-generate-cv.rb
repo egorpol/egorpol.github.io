@@ -23,6 +23,8 @@ class GenerateCVTest
     refute_includes @tex, 'scientific co-lead'
     refute_includes @tex, 'supervise doctoral candidates'
     assert_includes @tex, '10.4324/9781003118817-21'
+    assert_includes @tex, 'Polyakov, E. (2026). \\emph{Understanding and Emulating Time: Analyzing and Simulating Musical Microrhythm Timing with the beat\\_it Toolbox}. In: \\emph{Innovation in Music: Sound and Place} (pp. 155--169). Focal Press / Routledge. DOI: 10.4324/9781003614630-13. \\href{https://doi.org/10.4324/9781003614630-13}{DOI}'
+    refute_includes @tex, 'Polyakov, E. (in press). “Understanding and Emulating Time'
     assert_includes @tex, '[Dataset]. Zenodo. DOI: 10.5281/zenodo.23730119. \\href{https://doi.org/10.5281/zenodo.23730119}{DOI}'
     assert_includes @tex, 'https://laaber-verlag.de/detailview?no=00456'
     assert_includes @tex, 'https://nbn-resolving.org/urn:nbn:de:bsz:14-qucosa2-723858'
@@ -42,8 +44,14 @@ class GenerateCVTest
   end
 
   def test_in_press_entries_keep_their_links
-    assert_includes @tex, '\\href{https://www.routledge.com/Innovation-in-Music-Sound-and-Place/'
-    refute_includes @tex, 'Polyakov, E. (2026). \\emph{Understanding and Emulating Time'
+    cv = Marshal.load(Marshal.dump(@cv))
+    cv['publications']['in_press'] = [
+      { 'year' => 'in press', 'citation' => 'URL example.', 'url' => 'https://example.org/book' },
+      { 'year' => 'in press', 'citation' => 'DOI example.', 'doi' => 'https://doi.org/10.1000/example' }
+    ]
+    tex = generate_tex(cv)
+    assert_includes tex, 'URL example. \\href{https://example.org/book}{Link}'
+    assert_includes tex, 'DOI example. \\href{https://doi.org/10.1000/example}{DOI}'
   end
 
   def test_talks_and_submissions_link_their_materials
@@ -117,6 +125,7 @@ class GenerateCVTest
     assert_includes tex, '\\cvitem{}{Produzent, Mastering-Engineer und Komponist,'
     assert_includes tex, 'Verheiratet, zwei Kinder.'
     assert_includes tex, '\\cventry{seit 2025}{Kumulative Habilitation (laufend)}'
+    assert_includes tex, '\\emph{Innovation in Music: Sound and Place} (S. 155--169). Focal Press / Routledge. DOI: 10.4324/9781003614630-13. \\href{https://doi.org/10.4324/9781003614630-13}{DOI}'
     refute_includes tex, '2018 und 2020'
   end
 

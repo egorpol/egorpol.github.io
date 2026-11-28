@@ -27,6 +27,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/).
 - The Public Domain Sheet Music Finder note links the new claude-orchestrator note
 - The unused jekyll-paginate gem is no longer listed in the Gemfile
 - Release players use WaveSurfer 8.0.5, and the fixed player height is gone: one CSP hash now covers every size
+- *Understanding and Emulating Time* (beat_it, Routledge *Innovation in Music: Sound and Place*, pp. 155–169, DOI 10.4324/9781003614630-13) moved from in press to published on the CV, Publications, homepage highlights, and PDFs
 
 ### Fixed
 
