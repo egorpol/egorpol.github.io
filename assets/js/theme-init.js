@@ -16,4 +16,13 @@
     } catch (_error) {
         document.documentElement.dataset.chrome = 'on';
     }
+
+    // Hide a previously dismissed homepage notice before first paint so
+    // site-notice.js can load deferred without flashing or blocking the hero.
+    try {
+        var noticeVersion = document.documentElement.dataset.noticeVersion;
+        if (noticeVersion && localStorage.getItem('site-notice-dismissed') === noticeVersion) {
+            document.documentElement.dataset.siteNotice = 'dismissed';
+        }
+    } catch (_error) {}
 }());

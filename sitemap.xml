@@ -5,10 +5,15 @@ layout: null
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 {%- for node in site.html_pages -%}
 {%- unless node.sitemap == false or node.url == '/404.html' %}
+  {%- assign node_lastmod = node.last_modified_at -%}
+  {%- if node.url == '/notes/' and node_lastmod == nil and site.posts.first -%}
+    {%- assign node_lastmod = site.posts.first.date -%}
+  {%- endif %}
   <url>
     <loc>{{ node.url | absolute_url }}</loc>
-    <changefreq>monthly</changefreq>
-    <priority>{% if node.url == '/' %}1.0{% elsif node.url == '/cv/' %}0.9{% else %}0.8{% endif %}</priority>
+    {%- if node_lastmod %}
+    <lastmod>{{ node_lastmod | date: "%Y-%m-%d" }}</lastmod>
+    {%- endif %}
   </url>
 {%- endunless -%}
 {%- endfor -%}
@@ -16,9 +21,7 @@ layout: null
 {%- unless post.sitemap == false %}
   <url>
     <loc>{{ post.url | absolute_url }}</loc>
-    <lastmod>{{ post.date | date_to_xmlschema }}</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.6</priority>
+    <lastmod>{{ post.last_modified_at | default: post.date | date: "%Y-%m-%d" }}</lastmod>
   </url>
 {%- endunless -%}
 {%- endfor %}

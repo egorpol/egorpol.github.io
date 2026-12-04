@@ -2,8 +2,5 @@
 
 User-agent: *
 Allow: /
-Disallow: /_site/
-Disallow: /.jekyll-cache/
-Disallow: /.sass-cache/
 
 Sitemap: https://egorpol.github.io/sitemap.xml

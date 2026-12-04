@@ -3,6 +3,7 @@ layout: page
 title: Egor Polyakov
 description: "Computational musicologist, producer, and research software developer connecting music analysis, studio production and mastering, and teaching."
 permalink: /
+last_modified_at: 2026-12-04
 tags:
   - computational musicology
   - audio analysis
@@ -15,15 +16,29 @@ tags:
 structured_data:
   '@context': 'https://schema.org'
   '@type': 'Person'
+  '@id': 'https://egorpol.github.io/#person'
   name: 'Egor Polyakov'
   alternateName: 'Egor Poliakov'
+  honorificPrefix: 'Dr.'
   description: 'Computational musicologist, producer, and research software developer connecting music analysis, studio production and mastering, and teaching.'
   image: 'https://egorpol.github.io/assets/images/avatar.jpg'
-  url: 'https://egorpol.github.io'
+  url: 'https://egorpol.github.io/'
   jobTitle: 'Postdoctoral Researcher in Computational Musicology'
+  knowsAbout:
+    - 'Computational musicology'
+    - 'Music information retrieval'
+    - 'Music Encoding Initiative (MEI)'
+    - 'Audio analysis'
+    - 'Music production'
+    - 'Audio mastering'
+    - 'Electroacoustic composition'
+    - 'Research software engineering'
   worksFor:
-    '@type': 'Organization'
+    '@type': 'CollegeOrUniversity'
     name: 'University of Music FRANZ LISZT Weimar'
+    alternateName:
+      - 'Hochschule für Musik FRANZ LISZT Weimar'
+      - 'HfM Weimar'
     url: 'https://www.hfm-weimar.de/'
   email: 'mailto:egor.polyakov@hfm-weimar.de'
   identifier: 'https://orcid.org/0000-0003-0913-0429'
@@ -32,10 +47,12 @@ structured_data:
     - 'https://github.com/egorpol'
     - 'https://www.linkedin.com/in/egor-polyakov-6a2114315/'
   alumniOf:
-    - '@type': 'EducationalOrganization'
-      name: 'University of Music and Theatre Leipzig'
-    - '@type': 'EducationalOrganization'
+    - '@type': 'CollegeOrUniversity'
+      name: 'University of Music and Theatre “Felix Mendelssohn Bartholdy” Leipzig'
+      alternateName: 'Hochschule für Musik und Theater „Felix Mendelssohn Bartholdy“ Leipzig'
+    - '@type': 'CollegeOrUniversity'
       name: 'State University of Music and Performing Arts Stuttgart'
+      alternateName: 'Staatliche Hochschule für Musik und Darstellende Kunst Stuttgart'
 ---
 {% assign cv = site.data.cv %}
 
@@ -43,7 +60,7 @@ structured_data:
 
 <section class="hero" aria-labelledby="hero-title">
   <div class="hero-copy">
-    <p class="eyebrow">Postdoctoral researcher · HfM Weimar</p>
+    <p class="eyebrow">Egor Polyakov · Postdoctoral researcher · HfM Weimar</p>
     <h1 id="hero-title" tabindex="-1">I build tools to explore how music works</h1>
     <p class="lead">{{ cv.homepage.tagline }}</p>
     <div class="hero-actions">

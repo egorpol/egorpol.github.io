@@ -1,0 +1,7 @@
+{%- unless page.sitemap == false -%}
+{%- if page.breadcrumb -%}
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":{{ '/' | absolute_url | jsonify | replace: '<', '\u003c' }}}{%- for crumb in page.breadcrumb -%},{"@type":"ListItem","position":{{ forloop.index | plus: 1 }},"name":{{ crumb.title | jsonify | replace: '<', '\u003c' }},"item":{% if crumb.url %}{{ crumb.url | absolute_url | jsonify | replace: '<', '\u003c' }}{% else %}{{ page.url | absolute_url | jsonify | replace: '<', '\u003c' }}{% endif %}}{%- endfor -%}]}</script>
+{%- elsif page.collection == 'posts' -%}
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":{{ '/' | absolute_url | jsonify | replace: '<', '\u003c' }}},{"@type":"ListItem","position":2,"name":"Notes","item":{{ '/notes/' | absolute_url | jsonify | replace: '<', '\u003c' }}},{"@type":"ListItem","position":3,"name":{{ page.title | jsonify | replace: '<', '\u003c' }},"item":{{ page.url | absolute_url | jsonify | replace: '<', '\u003c' }}}]}</script>
+{%- endif -%}
+{%- endunless -%}

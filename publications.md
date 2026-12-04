@@ -3,6 +3,7 @@ layout: page
 title: Publications
 description: "Peer-reviewed publications, book chapters, and conference contributions by Egor Polyakov in computational musicology and music technology."
 permalink: /publications/
+last_modified_at: 2026-11-28
 breadcrumb:
   - title: Publications
 ---

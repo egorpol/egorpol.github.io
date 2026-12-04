@@ -3,32 +3,40 @@ layout: page
 title: Curriculum Vitae
 description: "CV of Egor Polyakov — computational musicology, production and mastering, research software, teaching, composition, and artistic-technical realisation."
 permalink: /cv/
+last_modified_at: 2026-12-04
 scripts:
   - /assets/js/cv-navigation.js
 breadcrumb:
   - title: CV
 structured_data:
   '@context': 'https://schema.org'
-  '@type': 'CreativeWork'
+  '@type': 'ProfilePage'
   name: 'Curriculum Vitae — Egor Polyakov'
   description: 'Professional curriculum vitae of Egor Polyakov, computational musicologist, producer, and postdoctoral researcher.'
-  creator:
+  url: 'https://egorpol.github.io/cv/'
+  dateModified: '2026-12-04'
+  inLanguage: 'en'
+  mainEntity:
     '@type': 'Person'
+    '@id': 'https://egorpol.github.io/#person'
     name: 'Egor Polyakov'
-    url: 'https://egorpol.github.io'
+    alternateName: 'Egor Poliakov'
+    honorificPrefix: 'Dr.'
+    jobTitle: 'Postdoctoral Researcher in Computational Musicology'
+    image: 'https://egorpol.github.io/assets/images/avatar.jpg'
+    url: 'https://egorpol.github.io/'
+    identifier: 'https://orcid.org/0000-0003-0913-0429'
+    worksFor:
+      '@type': 'CollegeOrUniversity'
+      name: 'University of Music FRANZ LISZT Weimar'
+      alternateName:
+        - 'Hochschule für Musik FRANZ LISZT Weimar'
+        - 'HfM Weimar'
+      url: 'https://www.hfm-weimar.de/'
     sameAs:
       - 'https://orcid.org/0000-0003-0913-0429'
       - 'https://github.com/egorpol'
-  url: 'https://egorpol.github.io/cv/'
-  genre: 'CurriculumVitae'
-  inLanguage: 'en'
-  about:
-    '@type': 'Person'
-    name: 'Egor Polyakov'
-    jobTitle: 'Postdoctoral Researcher in Computational Musicology'
-    worksFor:
-      '@type': 'Organization'
-      name: 'University of Music FRANZ LISZT Weimar'
+      - 'https://www.linkedin.com/in/egor-polyakov-6a2114315/'
 ---
 {% assign cv = site.data.cv %}
 

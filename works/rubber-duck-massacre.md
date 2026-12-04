@@ -3,7 +3,12 @@ layout: page
 title: The Rubber Duck Massacre EP
 description: "Listen to the 2008 Two Unknown Guys release The Rubber Duck Massacre EP and read about the project behind it."
 permalink: /works/rubber-duck-massacre/
+last_modified_at: 2026-12-04
 audio_player: true
+image: /assets/images/releases/two-unknown-guys-rubber-duck-massacre-original.jpg
+image_width: 300
+image_height: 300
+image_alt: "Cover artwork for The Rubber Duck Massacre EP by Two Unknown Guys"
 breadcrumb:
   - title: Works
     url: /works/
@@ -11,12 +16,45 @@ breadcrumb:
 scripts:
   - /assets/lib/wavesurfer-8.0.5.min.js
   - /assets/js/release-player.js?v=20261104-1
+structured_data:
+  '@context': 'https://schema.org'
+  '@type': 'MusicAlbum'
+  name: 'The Rubber Duck Massacre EP'
+  albumReleaseType: 'https://schema.org/EPRelease'
+  datePublished: '2008'
+  numTracks: 5
+  url: 'https://egorpol.github.io/works/rubber-duck-massacre/'
+  image: 'https://egorpol.github.io/assets/images/releases/two-unknown-guys-rubber-duck-massacre-original.jpg'
+  sameAs: 'https://archive.org/details/SN056'
+  byArtist:
+    '@type': 'MusicGroup'
+    name: 'Two Unknown Guys'
+    member:
+      '@type': 'Person'
+      '@id': 'https://egorpol.github.io/#person'
+      name: 'Egor Polyakov'
+  track:
+    - '@type': 'MusicRecording'
+      name: 'Open Source'
+      duration: 'PT6M45S'
+    - '@type': 'MusicRecording'
+      name: 'Aegis'
+      duration: 'PT7M27S'
+    - '@type': 'MusicRecording'
+      name: 'Catalyst'
+      duration: 'PT6M59S'
+    - '@type': 'MusicRecording'
+      name: 'Dampflok'
+      duration: 'PT7M1S'
+    - '@type': 'MusicRecording'
+      name: 'Bloodnight (Christoph Schindling Remix)'
+      duration: 'PT6M47S'
 ---
 
 <article class="release-page" data-release-player data-load="lazy">
   <header class="release-hero">
     <figure class="release-cover" data-release-cover data-pixel-cover="{{ '/assets/images/releases/two-unknown-guys-rubber-duck-massacre-zx.png' | relative_url }}" data-pixel-cover-dark="{{ '/assets/images/releases/two-unknown-guys-rubber-duck-massacre-zx-dark.png' | relative_url }}">
-      <img src="{{ '/assets/images/releases/two-unknown-guys-rubber-duck-massacre-original.jpg' | relative_url }}" alt="A monumental yellow rubber duck beside the water" width="300" height="300" data-no-viewer>
+      <img src="{{ '/assets/images/releases/two-unknown-guys-rubber-duck-massacre-original.jpg' | relative_url }}" alt="A monumental yellow rubber duck beside the water" loading="eager" fetchpriority="high" decoding="async" width="300" height="300" data-no-viewer>
       <figcaption>In Pixel view, move across the cover to uncover the original artwork.</figcaption>
     </figure>
 

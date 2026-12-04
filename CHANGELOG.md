@@ -28,6 +28,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/).
 - The unused jekyll-paginate gem is no longer listed in the Gemfile
 - Release players use WaveSurfer 8.0.5, and the fixed player height is gone: one CSP hash now covers every size
 - *Understanding and Emulating Time* (beat_it, Routledge *Innovation in Music: Sound and Place*, pp. 155–169, DOI 10.4324/9781003614630-13) moved from in press to published on the CV, Publications, homepage highlights, and PDFs
+- SEO, structured data, and performance: shortened homepage `<title>` to 59 chars, anchored name and German institution name in homepage content, added `author.url` / `author.uri` and dropped bogus `Organization` publisher from JSON-LD, upgraded CV schema to `ProfilePage`, added `BreadcrumbList` and `MusicAlbum` JSON-LD plus `og:image` dimensions/alt (including Rubber Duck Massacre cover), added `<lastmod>` dates to `sitemap.xml` and Search Console / Bing verification placeholders in `_config.yml`, preloaded `IBMPlexSans-SemiBold.woff2`, deferred `site-notice.js` via pre-paint `theme-init.js` state, re-encoded `avatar.webp` from an accidental 2-frame animation to a static 20.8 KB WebP, and optimized `paarwise.webp` (1.35 MB → 355 KB) and `manifold*.webp`
 
 ### Fixed
 

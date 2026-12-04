@@ -3,6 +3,7 @@ layout: page
 title: Teaching
 description: "Courses and seminars taught by Egor Polyakov in electroacoustic composition, computational music analysis, and AI for musicology."
 permalink: /teaching/
+last_modified_at: 2026-10-09
 breadcrumb:
   - title: Teaching
 ---
