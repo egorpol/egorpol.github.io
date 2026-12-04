@@ -2,8 +2,10 @@
 layout: post
 title: "The Public Domain Sheet Music Finder, three years later"
 date: 2026-10-28
+last_modified_at: 2026-11-23
 categories: [research, tools]
 tags: [musicology, public-domain, imslp, wikidata, python, data-sources]
+description: "Rebuilding a 2023 EU public-domain composer notebook into eu-pd-composers, combining Wikipedia, Wikidata, IMSLP, GND, and VIAF into a browsable dataset."
 excerpt: "My 2023 notebook for finding public-domain composers is now a versioned dataset with a browser. Most of the work went into checking that each record is the right person."
 ---
 

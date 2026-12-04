@@ -3,8 +3,12 @@ layout: page
 title: Swirl Planet EP
 description: "The Two Unknown Guys EP, four previously unreleased tracks recovered from an old backup, and the story of Ornithopter Records."
 permalink: /works/swirl-planet/
+last_modified_at: 2026-12-04
 audio_player: true
 image: /assets/images/releases/two-unknown-guys-swirl-planet-original.jpg
+image_width: 600
+image_height: 600
+image_alt: "Cover artwork for Swirl Planet EP by Two Unknown Guys"
 breadcrumb:
   - title: Works
     url: /works/
@@ -12,12 +16,42 @@ breadcrumb:
 scripts:
   - /assets/lib/wavesurfer-8.0.5.min.js
   - /assets/js/release-player.js?v=20261104-1
+structured_data:
+  '@context': 'https://schema.org'
+  '@type': 'MusicAlbum'
+  name: 'Swirl Planet EP'
+  albumReleaseType: 'https://schema.org/EPRelease'
+  datePublished: '2009'
+  numTracks: 4
+  url: 'https://egorpol.github.io/works/swirl-planet/'
+  image: 'https://egorpol.github.io/assets/images/releases/two-unknown-guys-swirl-planet-original.jpg'
+  sameAs: 'https://www.discogs.com/release/1634631'
+  byArtist:
+    '@type': 'MusicGroup'
+    name: 'Two Unknown Guys'
+    member:
+      '@type': 'Person'
+      '@id': 'https://egorpol.github.io/#person'
+      name: 'Egor Polyakov'
+  track:
+    - '@type': 'MusicRecording'
+      name: 'Swirl Planet'
+      duration: 'PT6M23S'
+    - '@type': 'MusicRecording'
+      name: 'Sand Movement'
+      duration: 'PT7M3S'
+    - '@type': 'MusicRecording'
+      name: 'Sand Movement (Christoph Schindling Remix)'
+      duration: 'PT8M3S'
+    - '@type': 'MusicRecording'
+      name: 'Sand Movement (Adverb Remix)'
+      duration: 'PT8M50S'
 ---
 
 <article class="release-page" data-release-player data-load="lazy">
   <header class="release-hero">
     <figure class="release-cover" data-release-cover data-pixel-cover="{{ '/assets/images/releases/two-unknown-guys-swirl-planet-zx.png' | relative_url }}" data-pixel-cover-dark="{{ '/assets/images/releases/two-unknown-guys-swirl-planet-zx-dark.png' | relative_url }}">
-      <img src="{{ '/assets/images/releases/two-unknown-guys-swirl-planet-original.jpg' | relative_url }}" alt="A weathered, eye-like planet floating against a dark field of stars" width="600" height="600" data-no-viewer>
+      <img src="{{ '/assets/images/releases/two-unknown-guys-swirl-planet-original.jpg' | relative_url }}" alt="A weathered, eye-like planet floating against a dark field of stars" loading="eager" fetchpriority="high" decoding="async" width="600" height="600" data-no-viewer>
       <figcaption>In Pixel view, move across the cover to uncover the original artwork.</figcaption>
     </figure>
     <div class="release-heading">

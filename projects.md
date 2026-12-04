@@ -3,6 +3,7 @@ layout: page
 title: Projects
 description: "Selected open research software and computational musicology projects by Egor Polyakov."
 permalink: /projects/
+last_modified_at: 2026-11-22
 breadcrumb:
   - title: Projects
 ---

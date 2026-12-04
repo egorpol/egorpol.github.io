@@ -2,6 +2,7 @@
 layout: post
 title: "Reading the logs of a phone that wouldn’t boot"
 date: 2026-10-11
+last_modified_at: 2026-11-22
 categories: [workflow, debugging]
 tags: [ios, idevicerestore, debugging, logs, two-factor]
 excerpt: "An iOS update failed twice at the very end. Finder’s logs showed why: the phone’s own space check passed when it should have failed."

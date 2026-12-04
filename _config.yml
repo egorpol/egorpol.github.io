@@ -1,17 +1,19 @@
 # Site settings. Restart `jekyll serve` after editing; this file is not reloaded.
 
 title: Egor Polyakov
-tagline: Computational musicologist, producer, and research software developer
+tagline: Computational Musicology, Production & Code
 email: egor.polyakov@hfm-weimar.de
 description: Computational musicology, music production and mastering, and open research software. Postdoctoral researcher at HfM Weimar.
-author: Egor Polyakov
+author:
+  name: Egor Polyakov
+  url: https://egorpol.github.io/
+  uri: https://egorpol.github.io/
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://egorpol.github.io" # the base hostname & protocol for your site
 github_username: egorpol
 lang: en
 locale: en_GB # og:locale, set by jekyll-seo-tag
 timezone: Europe/Berlin
-permalink: /notes/:year/:month/:day/:title
 
 
 markdown: kramdown
@@ -33,7 +35,12 @@ plugins:
   - jekyll-feed
   - jekyll-seo-tag
 
-logo: /assets/images/avatar.jpg
+# Search Console / Bing Webmaster Tools verification tokens.
+# Uncomment and fill once created; jekyll-seo-tag emits the meta tags automatically.
+# webmaster_verifications:
+#   google: ""
+#   bing: ""
+
 social:
   name: Egor Polyakov
   links:

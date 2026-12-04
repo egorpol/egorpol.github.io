@@ -4,6 +4,7 @@ title: "What the checks missed: notes on claude-orchestrator"
 date: 2026-11-23
 categories: [workflow, tools]
 tags: [claude-code, codex, cursor, antigravity, coding-agents, code-review]
+description: "Notes on claude-orchestrator: splitting coding work across Claude Code, Codex and Cursor, five failure modes checks missed, and provider terms."
 excerpt: "How I split work between Claude Code, Codex and Cursor, what it costs, five cases where agent work passed a check and was still wrong, and the provider terms that shape the setup."
 ---
 

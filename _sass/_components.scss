@@ -1,4 +1,8 @@
 /* A normal inline aside, not an alert or a blocking launch dialog. */
+html[data-site-notice="dismissed"] .site-notice {
+    display: none;
+}
+
 .site-notice {
     display: flex;
     align-items: flex-start;
