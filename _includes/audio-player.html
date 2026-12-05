@@ -27,3 +27,9 @@
   <p><strong>{{ include.title | escape }}</strong></p>
   <audio controls preload="none" src="{{ include.src | relative_url | escape }}" aria-label="{{ include.title | escape }}"></audio>
 </div>
+{% if include.download and include.download != 'false' and include.download != empty %}
+<p class="release-download">
+  <a class="text-link" href="{{ include.src | relative_url | escape }}"
+     download{% unless include.download == true or include.download == 'true' %}="{{ include.download | escape }}"{% endunless %}>Download MP3{% if include.file_size and include.file_size != empty %} · {{ include.file_size | escape }}{% endif %}<span class="visually-hidden"> — {{ include.title | escape }}</span></a>
+</p>
+{% endif %}

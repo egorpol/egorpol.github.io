@@ -1,3 +1,21 @@
+Repository licence scope
+
+- Site source code (layouts, includes, stylesheets, scripts, and build and test
+  tooling) is covered by the MIT License below.
+- The author's creative works and personal content are excluded from the MIT
+  License. This includes audio recordings under assets/audio/, musical scores,
+  images and cover artwork, programme notes, blog posts and notes, and CV PDFs
+  under assets/cv/. All rights are reserved by Egor Polyakov and any credited
+  co-authors, performers, or remixers unless an individual work page explicitly
+  states a Creative Commons licence, such as CC BY-NC-SA 4.0, for that work.
+- Third-party assets retain their existing rights and licence terms. Fonts in
+  assets/fonts/ use the SIL Open Font License 1.1 and WaveSurfer in assets/lib/
+  uses the BSD 3-Clause License. The Internet Archive sidecar files in the
+  SN056 audio folder have no recorded licence and are excluded from the site
+  build.
+
+---
+
 MIT License
 
 Copyright (c) 2025 Egor Polyakov
