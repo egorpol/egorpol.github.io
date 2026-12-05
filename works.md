@@ -3,7 +3,7 @@ layout: page
 title: Works
 description: "Compositions, electronic music releases, mastering, and live-electronics realisations by Egor Polyakov."
 permalink: /works/
-last_modified_at: 2026-11-22
+last_modified_at: 2026-12-04
 breadcrumb:
   - title: Works
 ---
@@ -22,7 +22,7 @@ breadcrumb:
     <li>
       <span class="reference-year">{{ work.year }}</span>
       <div>
-        <p class="work-title">{{ work.title }}</p>
+        <p class="work-title">{% if work.url %}<a href="{{ work.url | relative_url }}">{{ work.title }}</a>{% else %}{{ work.title }}{% endif %}</p>
         <p class="work-detail">{{ work.detail }}</p>
         {% if work.audio %}
         <audio class="work-audio" controls preload="none" src="{{ work.audio | relative_url }}"></audio>

@@ -1,9 +1,9 @@
 # Audio excerpts
 
-Short excerpts for the Works page and full tracks for the release pages. Keep
-excerpts to roughly 60–90 seconds and link other full works out to an external
-host — the repository should stay small and the site's Content-Security-Policy
-blocks third-party embeds.
+Short excerpts for the Works page and full tracks for dedicated release and
+composition pages. Keep excerpts to roughly 60–90 seconds and link other full
+works out to an external host. The repository should stay small, and the site's
+Content-Security-Policy blocks third-party embeds.
 
 To attach an excerpt, add `audio` (and optionally `audio_note`) to the relevant
 entry under `artistic_works` in `_data/cv.yml`:
@@ -34,6 +34,12 @@ ending in `(SN056)/`; their waveform images are under
 `assets/images/releases/*-waveforms/`. The archive.org sidecars in the SN056
 folder (`SN056_*.xml`, `SN056_rules.conf`, the `*pxl.jpg` thumbnails) stay in
 the repository but are excluded from the build, as they carry no licence.
+
+## Dedicated composition pages
+
+Store the published MP3 at `assets/audio/works/<slug>.mp3` and its waveform
+mask at `assets/images/works/<slug>-waveform.png` (generated with `scale=sqrt`).
+Dedicated composition pages use these files with `_includes/audio-player.html`.
 
 ## Raw material for future Works pages (local only)
 

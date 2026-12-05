@@ -1,0 +1,29 @@
+<div class="release-player-shell" data-title="{{ include.title | escape }}" data-duration="{{ include.duration | escape }}" data-src="{{ include.src | relative_url | escape }}" data-waveform="{{ include.waveform | relative_url | escape }}">
+  <audio class="release-audio" preload="{{ include.preload | default: 'none' | escape }}"></audio>
+  <div class="release-player-meta">
+    <span class="release-now-title">{{ include.title | escape }}</span>
+    <span>{{ include.format | default: 'MP3 · 320 kbps · 44.1 kHz' | escape }}</span>
+  </div>
+  <div class="release-waveform" role="slider" tabindex="0" aria-label="Seek through {{ include.title | escape }}" aria-valuemin="0" aria-valuemax="{{ include.duration | round }}" aria-valuenow="0" aria-valuetext="00:00 of {{ include.duration_label | escape }}">
+    <span class="release-wave-shape" aria-hidden="true"></span>
+    <span class="release-wave-played" aria-hidden="true"></span>
+    <span class="release-wave-playhead" aria-hidden="true"></span>
+    <span class="release-wave-engine" aria-hidden="true"></span>
+  </div>
+  <div class="release-transport">
+    <div class="release-patch" aria-label="Playback signal path">
+      <button class="release-play" type="button" aria-label="Play {{ include.title | escape }}" aria-pressed="false"><span aria-hidden="true">▶</span></button>
+      <span class="release-cord" aria-hidden="true"></span>
+      <span class="release-object">sfplay~<i aria-hidden="true"></i></span>
+      <span class="release-cord release-signal-cord" aria-hidden="true"></span>
+      <span class="release-object">dac~</span>
+      <span class="release-status" aria-live="polite">READY</span>
+    </div>
+    <time class="release-time">00:00 / {{ include.duration_label | escape }}</time>
+  </div>
+</div>
+
+<div class="release-fallback">
+  <p><strong>{{ include.title | escape }}</strong></p>
+  <audio controls preload="none" src="{{ include.src | relative_url | escape }}" aria-label="{{ include.title | escape }}"></audio>
+</div>
