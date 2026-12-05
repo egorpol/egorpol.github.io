@@ -9,6 +9,15 @@
         return;
     }
 
+    var trackButtons = Array.from(root.querySelectorAll('[data-track]'));
+    var tracks = trackButtons.map(function (button) { return button.dataset; });
+    if (!tracks.length) {
+        var shell = root.querySelector('.release-player-shell');
+        var trackData = shell && shell.dataset.src ? shell.dataset : root.dataset;
+        if (!trackData.src) return;
+        tracks.push(trackData);
+    }
+
     var page = document.documentElement;
     var audio = root.querySelector('.release-audio');
     var play = root.querySelector('.release-play');
@@ -19,7 +28,6 @@
     var nowTitle = root.querySelector('.release-now-title');
     var status = root.querySelector('.release-status');
     var time = root.querySelector('.release-time');
-    var tracks = Array.from(root.querySelectorAll('[data-track]'));
     var currentIndex = 0;
     var loadSequence = 0;
     var isLoading = false;
@@ -34,7 +42,7 @@
     function logPlayback(event, error) {
         var details = {
             event: event,
-            track: currentTrack().dataset.title,
+            track: currentTrack().title,
             requested: requestedPlayback,
             paused: audio.paused,
             time: audio.currentTime,
@@ -77,7 +85,7 @@
         var playerDuration = wavesurfer.getDuration();
         return Number.isFinite(playerDuration) && playerDuration > 0
             ? playerDuration
-            : Number(currentTrack().dataset.duration);
+            : Number(currentTrack().duration);
     }
 
     function renderProgress(currentSeconds) {
@@ -98,7 +106,7 @@
            prevents the next click from cancelling a still-pending play request. */
         root.classList.toggle('is-playing', requestedPlayback);
         play.setAttribute('aria-pressed', String(requestedPlayback));
-        play.setAttribute('aria-label', 'Play ' + currentTrack().dataset.title);
+        play.setAttribute('aria-label', 'Play ' + currentTrack().title);
         play.querySelector('span').textContent = requestedPlayback ? 'Ⅱ' : '▶';
         status.textContent = isLoading
             ? 'LOADING'
@@ -108,6 +116,7 @@
     }
 
     function setWaveformImage(url) {
+        if (!url) return;
         var value = 'url("' + url.replace(/"/g, '\\"') + '")';
         waveShape.style.setProperty('--release-waveform', value);
         wavePlayed.style.setProperty('--release-waveform', value);
@@ -182,18 +191,18 @@
         retryTime = Number.isFinite(resumeAt) ? resumeAt : null;
         currentIndex = (index + tracks.length) % tracks.length;
         var track = currentTrack();
-        var trackDuration = Number(track.dataset.duration);
+        var trackDuration = Number(track.duration);
         requestedPlayback = Boolean(autoplay);
 
-        tracks.forEach(function (candidate, candidateIndex) {
+        trackButtons.forEach(function (candidate, candidateIndex) {
             candidate.setAttribute('aria-current', candidateIndex === currentIndex ? 'true' : 'false');
         });
 
         isLoading = !downloadDeferred;
         wavesurfer.pause();
-        nowTitle.textContent = String(currentIndex + 1).padStart(2, '0') + ' · ' + track.dataset.title;
-        waveform.setAttribute('aria-label', 'Seek through ' + track.dataset.title);
-        setWaveformImage(track.dataset.waveform);
+        nowTitle.textContent = trackButtons.length ? String(currentIndex + 1).padStart(2, '0') + ' · ' + track.title : track.title;
+        waveform.setAttribute('aria-label', 'Seek through ' + track.title);
+        setWaveformImage(track.waveform);
         root.style.setProperty('--release-progress', '0%');
         renderPlaying();
         renderProgress(0);
@@ -205,7 +214,7 @@
            avoiding interrupted HTTP range reads in the embedded browser.
            WaveSurfer owns and revokes that URL. Supplied peaks keep it from
            decoding another full PCM copy just to render our existing image. */
-        fetch(track.dataset.src, { signal: trackDownload.signal }).then(function (response) {
+        fetch(track.src, { signal: trackDownload.signal }).then(function (response) {
             logPlayback('download response ' + response.status);
             if (!response.ok) throw new Error('Audio request failed: HTTP ' + response.status);
             return response.blob();
@@ -238,8 +247,8 @@
         requestedPlayback = !requestedPlayback;
         applyPlaybackRequest();
     });
-    tracks.forEach(function (track, index) {
-        track.addEventListener('click', function () { loadTrack(index, true); });
+    trackButtons.forEach(function (button, index) {
+        button.addEventListener('click', function () { loadTrack(index, true); });
     });
 
     /* Seeking a deferred track starts its download; the position is applied
@@ -284,7 +293,7 @@
         renderPlaying();
     });
     wavesurfer.on('finish', function () {
-        if (root.dataset.playback === 'once' && currentIndex === tracks.length - 1) {
+        if (tracks.length === 1 || (root.dataset.playback === 'once' && currentIndex === tracks.length - 1)) {
             requestedPlayback = false;
             audio.pause();
             renderPlaying();
