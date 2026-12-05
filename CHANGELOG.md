@@ -7,6 +7,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/).
 
 ### Added
 
+- Dedicated Stereo-Type II (2011) page with the full 2-channel tape piece and original German programme note
 - Dedicated Stereo-Type (2010) page with a reusable single-track audio player and the original German programme note
 - Release pages fall back to the browser’s own audio player when JavaScript is off or the waveform library fails to load
 - Note “Reading the logs of a phone that wouldn’t boot”, on a failed iOS update and its repair
