@@ -41,6 +41,17 @@ Store the published MP3 at `assets/audio/works/<slug>.mp3` and its waveform
 mask at `assets/images/works/<slug>-waveform.png` (generated with `scale=sqrt`).
 Dedicated composition pages use these files with `_includes/audio-player.html`.
 
+Set `download=true` on the include to show a **Download MP3** link below the
+player. Pass a filename as `download="<filename>.mp3"` to suggest a name for
+the saved file. Omit `download` or set `download=false` to hide the link. Add
+the optional `file_size` label using SI decimal MB (`bytes / 1_000_000`),
+for example `file_size="8.4 MB"`.
+
+Fixed-media works for which the author holds all rights may carry a CC BY-NC-SA
+4.0 licence and a **Download MP3** link. Works incorporating third-party
+archival samples stay **All rights reserved** and stream-only. Live recordings
+require written performer consent before Creative Commons licensing.
+
 ## Raw material for future Works pages (local only)
 
 These folders sit beside the published audio in the local working copy only.

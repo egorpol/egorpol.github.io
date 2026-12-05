@@ -3,7 +3,7 @@ layout: page
 title: Stereo-Type
 description: "Stereo-Type (2010), a fixed-media electroacoustic composition for 2-channel tape by Egor Polyakov."
 permalink: /works/stereo-type/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 audio_player: true
 breadcrumb:
   - title: Works
@@ -18,6 +18,7 @@ structured_data:
   name: 'Stereo-Type'
   dateCreated: '2010'
   url: 'https://egorpol.github.io/works/stereo-type/'
+  license: 'https://creativecommons.org/licenses/by-nc-sa/4.0/'
   musicCompositionForm: 'Electroacoustic music (2-channel tape)'
   composer:
     '@type': 'Person'
@@ -28,6 +29,7 @@ structured_data:
     name: 'Stereo-Type'
     duration: 'PT3M30S'
     url: 'https://egorpol.github.io/works/stereo-type/'
+    license: 'https://creativecommons.org/licenses/by-nc-sa/4.0/'
     byArtist:
       '@type': 'Person'
       '@id': 'https://egorpol.github.io/#person'
@@ -37,6 +39,7 @@ structured_data:
       contentUrl: 'https://egorpol.github.io/assets/audio/works/stereo-type.mp3'
       encodingFormat: 'audio/mpeg'
       duration: 'PT3M30S'
+      license: 'https://creativecommons.org/licenses/by-nc-sa/4.0/'
 ---
 
 <div class="release-page work-page" data-release-player data-load="lazy" data-playback="once">
@@ -49,11 +52,12 @@ structured_data:
       <div><dt>Medium</dt><dd>2-channel tape</dd></div>
       <div><dt>Duration</dt><dd>03:30</dd></div>
       <div><dt>Audio</dt><dd>MP3 · 320 kbps · stereo · 44.1 kHz</dd></div>
+      <div><dt>Licence</dt><dd><a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="license noopener noreferrer">CC BY-NC-SA 4.0</a></dd></div>
     </dl>
   </header>
 
   <section class="content-section release-listen" aria-label="Stereo-Type audio player">
-    {% include audio-player.html title="Stereo-Type" src="/assets/audio/works/stereo-type.mp3" waveform="/assets/images/works/stereo-type-waveform.png" duration="210.009887" duration_label="03:30" format="MP3 · 320 kbps · 44.1 kHz" %}
+    {% include audio-player.html title="Stereo-Type" src="/assets/audio/works/stereo-type.mp3" waveform="/assets/images/works/stereo-type-waveform.png" duration="210.009887" duration_label="03:30" format="MP3 · 320 kbps · 44.1 kHz" download=true file_size="8.4 MB" %}
   </section>
 
   <section class="content-section work-note" aria-labelledby="programme-note-title">

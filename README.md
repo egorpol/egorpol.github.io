@@ -71,4 +71,16 @@ git diff --check
 
 ## License
 
-Site source is available under the [MIT License](LICENSE).
+- The MIT License covers site source code, including layouts, includes,
+  stylesheets, scripts, and build and test tooling. See [LICENSE](LICENSE).
+- The author's creative works and personal content are excluded from the MIT
+  License. This includes recordings in `assets/audio/`, musical scores, images
+  and cover artwork, programme notes, blog posts and notes, and CV PDFs in
+  `assets/cv/`. All rights are reserved by Egor Polyakov and any credited
+  co-authors, performers, or remixers unless an individual work page explicitly
+  states a Creative Commons licence for that work, such as CC BY-NC-SA 4.0.
+- Third-party assets retain their existing rights and licence terms. Fonts in
+  `assets/fonts/` use the SIL Open Font License 1.1 and WaveSurfer in
+  `assets/lib/` uses the BSD 3-Clause License. The Internet Archive sidecar
+  files in the SN056 audio folder have no recorded licence and are excluded
+  from the site build.

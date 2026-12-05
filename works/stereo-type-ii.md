@@ -49,6 +49,7 @@ structured_data:
       <div><dt>Medium</dt><dd>2-channel tape</dd></div>
       <div><dt>Duration</dt><dd>04:40</dd></div>
       <div><dt>Audio</dt><dd>MP3 · 320 kbps · stereo · 44.1 kHz</dd></div>
+      <div><dt>Licence</dt><dd>All rights reserved</dd></div>
     </dl>
   </header>
 

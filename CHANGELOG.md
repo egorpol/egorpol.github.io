@@ -7,6 +7,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/).
 
 ### Added
 
+- Opt-in MP3 download and CC BY-NC-SA 4.0 licence metadata for *Stereo-Type*; *Stereo-Type II* is marked All rights reserved and remains stream-only
 - Dedicated Stereo-Type II (2011) page with the full 2-channel tape piece and original German programme note
 - Dedicated Stereo-Type (2010) page with a reusable single-track audio player and the original German programme note
 - Release pages fall back to the browser’s own audio player when JavaScript is off or the waveform library fails to load
@@ -22,6 +23,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/).
 
 ### Changed
 
+- Clarified the MIT source-code scope, creative-work rights, and third-party licence terms in `LICENSE` and `README.md`
 - Unreferenced files (old cover exports, unused IBM Plex Serif fonts, archive.org sidecars) and the default theme’s stylesheet are no longer published (about 8.3 MB)
 - Release players download a track only after Play, a track choice, or a seek, not on page open (15–16 MB)
 - Notes intro and description reworded: occasional notes, now including debugging
