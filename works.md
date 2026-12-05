@@ -3,7 +3,7 @@ layout: page
 title: Works
 description: "Compositions, electronic music releases, mastering, and live-electronics realisations by Egor Polyakov."
 permalink: /works/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 breadcrumb:
   - title: Works
 ---
